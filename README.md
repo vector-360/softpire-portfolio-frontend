@@ -1,16 +1,54 @@
-# React + Vite
+# Softpire Technologies — Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The frontend website for **Softpire Technologies**, a digital solutions company focused on helping businesses and brands build, grow, and scale.
 
-Currently, two official plugins are available:
+## Website Sections
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The application is organised into the following pages:
 
-## React Compiler
+- Home
+- About
+- Services
+- Projects
+- Contact
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- React Router
+- Vite
+- JavaScript
+- Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/vector-360/softpire-portfolio-frontend.git
+cd softpire-portfolio-frontend
+npm install
+npm run dev
+```
+
+Vite will print the local development URL in the terminal.
+
+## Available Scripts
+
+- `npm run dev` — start the development server
+- `npm run build` — create a production build
+- `npm run lint` — run ESLint
+- `npm run preview` — preview the production build
+
+## Project Status
+
+This repository contains the frontend implementation. Features and content may continue to evolve as the Softpire website is developed.
+
+## Author
+
+**Vector** — [GitHub](https://github.com/vector-360)
